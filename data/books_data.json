@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:23:15.126544+00:00",
+  "updated_at": "2026-12-05T03:59:44.935682+00:00",
   "books": [
     {
       "id": "book-1",
@@ -86,50 +86,50 @@
           "title": "NAVER",
           "snippet": "검색 <input id=\"nx_query\" type=\"text\" name=\"query\" class=\"box_window\" value=\"\"말이 줄어든 자리에 남는 것들\" \"김현승\"\" maxlength=\"255\" accesskey=\"s\" autocomplete=\"off\" placeholder=\"검색어를 입력해 주세요.\" role=\"combobox\"...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.naver.com"
         },
         {
           "title": "말이 줄어든 자리에 남는 것들 @ 김현승",
           "snippet": "🚨 주문제작 환불규정 ; 부크크의 모든 종이도서의 경우 주문 후 제작이 시작되므로 “발송준비중” 상",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://bookk.co.kr/bookStore/6b0590cade1ad179312a4036"
         },
         {
           "title": "말이 줄어든 자리에 남는 것들 @ 김현승",
           "snippet": "우리는 얼마나 많은 말을 하며 살아왔을까. 나를 이해시키기 위해 설명하고, 오해받지 않기 위해 해명",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://bookk.co.kr/bookStore/6b07a74913cd34e08772d3cc"
         },
         {
           "title": "말이 줄어든 자리에 남는 것들",
           "snippet": "11월 신간  출판 BOOKK(부크크) 2026.11.25. 도서 <a...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
-          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011280&frm=PBOKPRO&h=5d871519cfc212a09b8fde6f754a88c6de1bab67&nv_mid=62727154922&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX8W9ZLS"
+          "date": "2026-12-05",
+          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011280&frm=PBOKPRO&h=c25b7d13d230cca559a0e5ef44efe0a19c65fe30&nv_mid=62727154922&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX9VVDQV"
         },
         {
           "title": "말이 줄어든 자리에 남는 것들 BOOKK(부크크) 김현승 저",
           "snippet": "출판 BOOKK(부크크) 도서 <a...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
-          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011720&frm=PBOKPRO&h=32e2e72b821a76531fdcd87af65faa424309b000&nv_mid=62721952238&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX8W9ZLS"
+          "date": "2026-12-05",
+          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011720&frm=PBOKPRO&h=a875c19bb5caa34ed712cd2530d8e54240c4ab6b&nv_mid=62721952238&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX9VVDQV"
         },
         {
           "title": "말이 줄어든 자리에 남는 것들",
           "snippet": "저자 김현승 출판 BOOKK(부크크) 2026.11.25. 도서 <a...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
-          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011280&frm=PBOKPRO&h=2f83bf1fe2293019f44b51c11450aa4cdf660841&nv_mid=91465017637&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX8W9ZLS"
+          "date": "2026-12-05",
+          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011280&frm=PBOKPRO&h=6ff9ae384af2f867fcb7df4ccf93b9617f50cd97&nv_mid=91465017637&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX9VVDQV"
         },
         {
           "title": "[eBook] 말이 줄어든 자리에 남는 것들",
           "snippet": "출판 부크크 2026.11.26. e북 <a...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
-          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011380&frm=PBOKPRO&h=d4e1e3faf6ece85021cadaaa5aa7f6c7c1cfb8b5&nv_mid=62639216093&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX8W9ZLS"
+          "date": "2026-12-05",
+          "link": "https://cr3.shopping.naver.com/v2/bridge/book/searchGate?cat_id=50011380&frm=PBOKPRO&h=3a4f2d5f59bbcd4824d9a8774c8366459276644a&nv_mid=62639216093&query=%22%EB%A7%90%EC%9D%B4+%EC%A4%84%EC%96%B4%EB%93%A0+%EC%9E%90%EB%A6%AC%EC%97%90+%EB%82%A8%EB%8A%94+%EA%B2%83%EB%93%A4%22+%22%EA%B9%80%ED%98%84%EC%8A%B9%22&t=MX9VVDQV"
         }
       ],
       "press": [
@@ -137,7 +137,7 @@
           "title": "NAVER",
           "snippet": "검색 <input id=\"nx_query\" type=\"text\" name=\"query\" class=\"box_window\" value=\"\"말이 줄어든 자리에 남는 것들\" \"김현승\"\" maxlength=\"255\" accesskey=\"s\" autocomplete=\"off\" placeholder=\"검색어를 입력해 주세요.\" role=\"combobox\"...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.naver.com"
         }
       ]
@@ -336,21 +336,21 @@
           "title": "멈춰서 돌아본다 (작가 김현승 ) – 책을 읽고 나서",
           "snippet": "돌아본다 '는 단순히 읽고 끝나는 책이 아니라, 스스로에게 질문을 던지고 답을 찾게 만드는 책이었습니다. 삶의 속도에 지쳐 방향을 잃었다고 느낀다면, 이 책( 멈춰서 돌아",
           "blogger": "네이버 블로그",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://blog.naver.com/mjk123gold/223798342794"
         },
         {
           "title": "멈춰서 돌아본다 [시집] – 바쁜 일상 속 쉼표를 찾다",
-          "snippet": "나 역시 이 책을 읽으며 바쁜 삶 속에서도 나 자신을 위한 쉼표를 찍어야겠다는 생각을 중간 중간 했던것 같습니다. 때때로 멈춰서 , 돌아보는",
+          "snippet": "마무리하며 『 멈춰서 돌아본다 ( 김현승 작가)』는 단순한 시집이 아닌듯 했습니다. 물론, 책 자체가 무겁거나 한건 아니고요. 우리에게 삶의 속도를 조절하고",
           "blogger": "네이버 블로그",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://blog.naver.com/koreaca1014/223805865836"
         },
         {
           "title": "책 후기: 멈춰서 돌아본다",
-          "snippet": "하지만 때로는 속도를 늦추고, 걸어온 길을 돌아보는 것이 더 나은 방향으로 나아가기 위한 중요한 과정임을 깨닫게 되었다. 저자의 솔직한 경험과 섬세한 통찰이 곳곳에 녹아 있어... 삶의 방",
+          "snippet": "무심코 지나쳤던 순간들이 사실은 내 삶을 이루는 소중한 조각들이었음을 깨닫게 되었다. 이 책( 멈춰서 돌아본다 )은 바쁜 일상 속에서 잠시 멈춰 자신의 삶을 되돌아보고 싶은 사람들에게 꼭 추천",
           "blogger": "네이버 블로그",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://blog.naver.com/makett1/223798359664"
         }
       ],
@@ -359,14 +359,14 @@
           "title": "NAVER",
           "snippet": "검색 <input id=\"nx_query\" type=\"text\" name=\"query\" class=\"box_window\" value=\"\"멈춰서 돌아본다\" \"김현승\"\" maxlength=\"255\" accesskey=\"s\" autocomplete=\"off\" placeholder=\"검색어를 입력해 주세요.\" role=\"combobox\"...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.naver.com"
         },
         {
           "title": "김현승 작가, ' 멈춰서 돌아본다 ' 출간…\"스스로를 사랑하는 시간이 되길...",
           "snippet": "김현승 작가의 ' 멈춰서 돌아본다 '는 30대 중반으로 접어든 시기에 부드럽고 행복한 삶을 살아가기 위해서는 '멈춤'이라는 시간을 갖고 나를 돌아봐야, 마침표를 찍는 순간 한 인생이 완성될 수 있다는 생각을 하며 써 내려간 시집이다. 이 책은 너무 빠르고 힘들게 앞만 보고 달리고 있는 이들에게 잠시 멈춰서 ... <div c",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=64449"
         }
       ]
@@ -498,56 +498,56 @@
           "title": "NAVER",
           "snippet": "검색 <input id=\"nx_query\" type=\"text\" name=\"query\" class=\"box_window\" value=\"\"하루가 행복할 수 있다면\" \"김현승\"\" maxlength=\"255\" accesskey=\"s\" autocomplete=\"off\" placeholder=\"검색어를 입력해 주세요.\" role=\"combobox\"...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.naver.com"
         },
         {
           "title": "하루가 행복할 수 있다면 | 김현승 | BOOKK(부크크)",
           "snippet": "하루가 행복할 수 있다면 . “ 하루가 지나면 아는게 많아질 줄 알았는데,",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.yes24.com/product/goods/93745886"
         },
         {
           "title": "하루가 행복할 수 있다면 | 김현승",
           "snippet": "알라딘 만권당 삼성카드, 알라딘 15% 청구 할인 ; 최대 1만원 또는 2만원 할인(전월",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=253645667"
         },
         {
           "title": "김현승 작가 ‘ 하루가 행복할 수 있다면 ’ 출간…어른이 된 이들에게 전하는 행복 이란 작은 위로",
           "snippet": "‘나이 들면 알게 될 거야’라는 말은 어릴 적부터 만병통치약인 것처럼 모든 의문에 답",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.readersnews.com/news/articleView.html?idxno=102888"
         },
         {
           "title": "하루가 행복할 수 있다면 @ 김현승",
           "snippet": "하루가 지나면 아는게 많아질 줄 알았는데, 하루가 지나",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://bookk.co.kr/bookStore/646ab29e4222b24502d359f0"
         },
         {
           "title": "하루가 행복할 수 있다면 @ 김현승",
           "snippet": "분야 : 시 에세이, 용도 : ISBN 발부 책 판매용, 출판형태 : 종이책, 페이지수 : 234 페이지, 인쇄컬러 : 흑백, 규격",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://bookk.co.kr/book/view/91030"
         },
         {
           "title": "sconn.io › 일반도서 › 문학 › 하루가 행복할 수 있다면",
           "snippet": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 3 16\" class=\"sds-comps-svg sds-comps-icon sds-comps-icon-size-md1 CRU4JT9Q9IPYAxBJ sds-comps-option-icon\" width=\"3\" hei",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://sconn.io/product/467453"
         },
         {
           "title": "김현승 작가 ' 하루가 행복할 수 있다면 ' 출간…어른이 된 이들에게 전하...",
           "snippet": "김현승 작가의 ' 하루가 행복할 수 있다면 '은 작가가 홀로 타지에서 직장 생활을 하며 보고, 듣고, 느꼈던 하루 하루 를 정리하며 20대 끝자락에 쓴 글이다. 어른이 되면 모든 것을 알 수<",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "http://www.readersnews.com/news/articleView.html?idxno=102888"
         }
       ],
@@ -556,21 +556,21 @@
           "title": "NAVER",
           "snippet": "검색 <input id=\"nx_query\" type=\"text\" name=\"query\" class=\"box_window\" value=\"\"하루가 행복할 수 있다면\" \"김현승\"\" maxlength=\"255\" accesskey=\"s\" autocomplete=\"off\" placeholder=\"검색어를 입력해 주세요.\" role=\"combobox\"...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.naver.com"
         },
         {
           "title": "김현승 작가 ' 하루가 행복할 수 있다면 ' 출간…어른이 된 이들에게 전하...",
           "snippet": "김현승 작가의 ' 하루가 행복할 수 있다면 '은 작가가 홀로 타지에서 직장 생활을 하며 보고, 듣고, 느꼈던 하루 하루 를 정리하며 20대 끝자락에 쓴 글이다. 어른이 되면 모든 것을 알 수 있을 것이라 기대했지만, 나이가 들어도 여전히 모르는 것도, 이해해야 할 것도 많은 작가 본인의 경험을 통해 같은 시대를... <a nocr=\"1\"...",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "http://www.readersnews.com/news/articleView.html?idxno=102888"
         },
         {
           "title": "김현승 작가, '멈춰서 돌아본다' 출간…\"스스로를 사랑하는 시간이 되길...",
           "snippet": "김현승 작가는 홀로 타지에서 사회생활을 하면서 보고, 듣고, 느꼈던 일들을 20대 끝자락에 정리하여, ' 하루가 행복할 수 있다면 '이라는 시&에세이를 출간한 바 있다. 이번 '멈춰서 돌아본다'는 작가가 삶을 살아가면서 깨달은 멈춤에 대해 이야기하며, 온전한 나의 인생을 완성할 계기를 제시하고 있다. 김현승 ... <",
           "blogger": "네이버 검색",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=64449"
         }
       ]
